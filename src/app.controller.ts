@@ -6,7 +6,7 @@ export class AppController {
   constructor(private readonly appService: AppService) {}
 
   @Get('quiz/:selection')
-  getQuiz(@Param('selection') selection: string) {
+  getQuiz(@Param('selection') selection: string): string | object {
     return this.appService.getQuiz(selection);
   }
 }
