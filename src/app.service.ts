@@ -15,6 +15,9 @@ interface Question {
 
 @Injectable()
 export class AppService {
+  getQuizzes(): string[] {
+    return ['JavaScript', 'HTML', 'CSS', 'Accessibility'];
+  }
   getQuiz(selection: string): string | Quiz {
     try {
       const quizzes_find: Quiz | null =

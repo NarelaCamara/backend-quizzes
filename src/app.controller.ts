@@ -9,4 +9,9 @@ export class AppController {
   getQuiz(@Param('selection') selection: string): string | object {
     return this.appService.getQuiz(selection);
   }
+
+  @Get('all')
+  getQuizzes(): string[] {
+    return this.appService.getQuizzes();
+  }
 }
